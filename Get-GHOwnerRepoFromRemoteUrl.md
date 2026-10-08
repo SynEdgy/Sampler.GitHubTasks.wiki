@@ -22,7 +22,7 @@ Licensed under the MIT License.
 
 ### EXAMPLE 1
 ```
-Get-GHOwnerRepoFromRemoteUrl -RemoteUrl git@github.com:gaelcolas/Sampler.GitHubTasks.git
+Get-GHOwnerRepoFromRemoteUrl -RemoteUrl git@github.com:SynEdgy/Sampler.GitHubTasks.git
 ```
 
 ## PARAMETERS
